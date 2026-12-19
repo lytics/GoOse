@@ -607,33 +607,7 @@ __reach_config = {
     <style type="text/css">
 html[xmlns] .aol-navbar.clearfix {display: none;}
 #uk-lifestyle .aol-navbar.clearfix {display: none !important;}</style>
-<div id="aolukhat-wrapper"><script type="text/javascript">
-var Site=Site||{};
-Site.DevID="ao1iOT5AMk5M0bCc";
-jQuery(document).ready(function(){
-jQuery.ajax({
-                type: 'GET',
-                url: 'http://partners.aol.co.uk/header/aolhat/?format=json&callback=?',
-                async: false,
-                jsonpCallback: 'jsonCallback',
-                contentType: "application/json",
-                dataType: 'jsonp',
-                success: function(json) {
-                var hatHTML = "<link media='screen' type='text/css' rel='stylesheet' href='"+json.response[0]['csslink']+"' />";
-                hatHTML+= json.response[0]['data'];                
-                jQuery('#aolukhat-wrapper').prepend(hatHTML);                                                                
-                (function(d){
-                        var s = d.createElement('script');
-                        s.src = (location.protocol == 'https:' ? 'https://s' : 'http://o') + '.aolcdn.com/os_merge/?file=' + json.response[0]['cookiesrc'];
-                        jQuery('head').prepend(s);                        
-                })(document);        
-        },
-        error: function(e) {
-        console.log("aol hat not working " + e.message);
-        }
-        });
-});        
-</script>
+<div id="aolukhat-wrapper">
 
 </div>
 <!--

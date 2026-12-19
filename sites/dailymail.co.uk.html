@@ -309,72 +309,7 @@ var adType='dart',
     
     
 
-    <script type="text/javascript"><!--
-    var refererHost = "direct";
-    if (document.referrer) {
-        var docReferrerHostMatches = new RegExp("://([^/]*)/.*").exec(document.referrer);
-        /* Check just to be safe */
-        if (docReferrerHostMatches) {
-            var docReferrerHost = docReferrerHostMatches[1];
-            refererHost = docReferrerHost;
-        }
-    }
-    // login tracking (1)
-    DM.pageEvents.listen(DM.pageEvents.PAGE_LOGIN_BUTTON_CLICKED, function (obj, event, pars){
-        if (pars.action === 'loggingIn'){
-            document.cookie = "attempting_login=true; path=/";
-        }
-    });
-
-    DM.setPageMetadata((function (){
-        var pagemeta = {
-            comscoreClientId: '14366613',
-            comscoreNsSite: 'master',
-            domain: 'dailymail.co.uk',
-            channel: '/news',
-            subChannel: '' || '/news',
-            subChannel2: '',
-            contentType: '' || 'article',
-            articleTitle: 'Debenhams and House of Fraser charge for PAPER BAGS as Tesco give them away',
-            articleId: '3316789',
-            articleVersionNumber: '13204226',
-            internalSearchTerms: searchTerms,
-            loggedInStatus: (DM.isLoggedIn ? 'Logged In' : 'Logged Out'),
-            galleryTitle: '',
-            galleryId: '',
-            threadTitle: '',
-            threadId: '',
-            userId: DM.userId,
-            partnerSite: '',
-            publishedDate: new Date(1447409718000),
-	    updatedDate: new Date(1447410821000),
-            authorName: 'Mail Online Reporter',
-            errorUrl: '',
-            serverDate: new Date(1447424740240),
-            url: 'D=g',
-            referringSubDomain: refererHost,
-            inlineLinks: '',
-            pageName: '' || '/news/article',
-            products: '',
-            bundleVersion: 'gunther-2028',
-            bundleLocation: 'http://scripts.dailymail.co.uk/static/gunther/gunther-2028',
-            videoBundleLocation: 'http://scripts.dailymail.co.uk/static/gunther/gunther-1989',
-	    textBased: false,
-            isDecorator: '' === 'true'
-        };
-        // login tracking (1)
-        if (document.cookie.replace(/(?:(?:^|.*;\s*)attempting_login\s*\=\s*([^;]*).*$)|^.*$/, "$1") === "true" &&
-            DM.isLoggedIn) {
-              document.cookie = "attempting_login=false; path=/";
-              pagemeta.registrationEntry = 'Successfully Logged In';
-        }
-
-        return pagemeta;
-    }()));
-
-    /************* DO NOT ALTER ANYTHING BELOW THIS LINE ! **************/
-    DM.pageEvents.fireEvent(DM.pageEvents.PAGE_RENDER_STARTED, DM.getPageMetadata());
-    //--></script>
+    
     <script type="text/javascript"><!--
     if(navigator.appVersion.indexOf('MSIE')>=0)document.write(unescape('%3C')+'\!-'+'-')
     //--></script><!--/DO NOT REMOVE/-->
