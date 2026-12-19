@@ -1105,51 +1105,7 @@
     })
 })();
  </script>   <script type="text/javascript"> if (typeof require !== 'undefined') { require(['istats-1'], function(istats){ istats.track('external', { region: document.getElementsByTagName('body')[0] }); istats.track('download', { region: document.getElementsByTagName('body')[0] }); }); } </script>                 <img alt="" id="livestats" src="http://stats.bbc.co.uk/o.gif?~RS~s~RS~News~RS~t~RS~HighWeb_Story~RS~i~RS~34744858~RS~p~RS~99108~RS~a~RS~Domestic~RS~u~RS~/news/health-34744858~RS~r~RS~0~RS~q~RS~0~RS~z~RS~7779~RS~">     <script> window.old_onload = window.onload; window.onload = function() { if(window.old_onload) { window.old_onload(); } window.loaded = true; }; </script> <!-- Chartbeat Web Analytics code - start -->
-<script type="text/javascript">
-    var _sf_async_config={};
-    /** CONFIGURATION START **/
-    _sf_async_config.uid = "50924";
-    _sf_async_config.domain = "www.bbc.co.uk";
-    _sf_async_config.sections = "News, News - health, News - STY, News - health - STY";
-    <!-- if page is an index, add the edition to the path -->
-    _sf_async_config.path = "bbc.co.uk/news/health-34744858";
-    (function() {
-        var noCookies = true;
-        var cookiePrefix = '_chartbeat';
-        if ("object" === typeof bbccookies && typeof bbccookies.readPolicy == 'function') {
-            noCookies = !bbccookies.readPolicy().performance;
-        }
-        if (noCookies && document.cookie.indexOf(cookiePrefix) !== -1) {
-            //Find and remove cookies whose names begin with '_chartbeat'
-            var cookieSplit = document.cookie.split(';');
-            var cookieLength = cookieSplit.length;
-            while (cookieLength--) {
-                var cookie = cookieSplit[cookieLength].replace(/^\s+|\s+$/g, '');
-                var cookieName = cookie.split('=')[0];
 
-                if (cookieName.indexOf(cookiePrefix) === 0) {
-                    document.cookie = cookieName + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/;';
-                }
-            }
-        }
-        _sf_async_config.noCookies = noCookies;
-    }());
-
-    /** CONFIGURATION END **/
-    (function(){
-        function loadChartbeat() {
-            window._sf_endpt=(new Date()).getTime();
-            var e = document.createElement("script");
-            e.setAttribute("language", "javascript");
-            e.setAttribute("type", "text/javascript");
-            e.setAttribute('src', '//static.chartbeat.com/js/chartbeat.js');
-            document.body.appendChild(e);
-        }
-        var oldonload = window.onload;
-        window.onload = (typeof window.onload != "function") ?
-            loadChartbeat : function() { oldonload(); loadChartbeat(); };
-    }());
-</script>
 <!-- Chartbeat Web Analytics code - end -->
  <!-- comscore mmx - start -->
 <script>
